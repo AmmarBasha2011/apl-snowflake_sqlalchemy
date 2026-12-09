@@ -1,20 +1,20 @@
 {
-  "name": "snowflake_sqlalchemy",
-  "package": "snowflake-sqlalchemy",
-  "version": "1.0.0",
-  "title": "مكتبة snowflake_sqlalchemy — مكتبة snowflake للغة APL للغة APL",
-  "description": "مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة snowflake.",
-  "entry": "snowflake_sqlalchemy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "snowflake-sqlalchemy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "snowflake_sqlalchemy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-snowflake_sqlalchemy"
+ "name": "snowflake_sqlalchemy",
+ "package": "snowflake-sqlalchemy",
+ "version": "1.0.0",
+ "title": "مكتبة snowflake_sqlalchemy للغة APL",
+ "description": "مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة snowflake.",
+ "entry": "snowflake_sqlalchemy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "snowflake-sqlalchemy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "snowflake_sqlalchemy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-snowflake_sqlalchemy"
 }
